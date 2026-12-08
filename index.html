@@ -235,8 +235,8 @@
 
 <script>
   // ---- Supabase config ----
-  const SUPABASE_URL = "https://czfsdymayvbynvbyjsbk.supabase.co";
-  const SUPABASE_ANON_KEY = "sb_publishable_IkuJLdUyhUd78FzS9WpGDw_JCZOt0Hg";
+  const SUPABASE_URL = "https://ohbagjnqunijidbeyjiy.supabase.co";
+  const SUPABASE_ANON_KEY = "sb_publishable_8tuTfi4nDDMPWZMalQTSRQ_-OYPFUlP";
   const REST_URL = SUPABASE_URL + "/rest/v1/email_events?select=*&order=created_at.desc&limit=5000";
 
   document.getElementById("settingsProjectUrl").textContent = SUPABASE_URL;
@@ -292,7 +292,6 @@
       console.error("Failed to load events:", err);
     }
 
-    // Yahan columns ko database ke asal naam ('action' aur 'email') ke mutabiq map kiya gaya hai
     const opens = rows.filter(r => r.action === "open");
     const clicks = rows.filter(r => r.action === "click");
 
@@ -390,7 +389,7 @@
   }
 
   loadAll();
-  setInterval(loadAll, 30000); // auto-refresh every 30s
+  setInterval(loadAll, 30000);
 </script>
 
 </body>
